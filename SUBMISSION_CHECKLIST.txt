@@ -1,0 +1,8 @@
+PROJECT SUBMISSION CHECKLIST
+
+[ ] Run design.sv and testbench.sv in EDA Playground
+[ ] Verify the log says ALL 512 TESTS PASSED!
+[ ] Open EPWave and display signals: a, b, cin, sum, cout
+[ ] Save your own waveform screenshot as waveform.png
+[ ] Add your name, course/batch, and date to README.md
+[ ] Review the files before uploading to GitHub or submitting
